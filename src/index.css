@@ -1,0 +1,47 @@
+:root {
+  --display-font: 'Share Tech Mono', 'JetBrains Mono', 'Courier New', monospace;
+  --body-font: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+  --text-strong: #d8ffe6;
+  --text-muted: #8db8a0;
+  --accent: #23ff8f;
+  --accent-strong: #14c96d;
+  --edge-soft: rgba(35, 255, 143, 0.2);
+  --edge-medium: rgba(35, 255, 143, 0.42);
+  --shadow: 0 18px 42px rgba(0, 0, 0, 0.55);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--body-font);
+  background:
+    radial-gradient(circle at 18% 10%, rgba(23, 112, 62, 0.22), transparent 34%),
+    radial-gradient(circle at 85% 3%, rgba(21, 166, 99, 0.18), transparent 32%),
+    linear-gradient(180deg, #060807 0%, #030504 100%);
+  color: var(--text-strong);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: linear-gradient(rgba(35, 255, 143, 0.04) 1px, transparent 1px);
+  background-size: 100% 4px;
+  pointer-events: none;
+}
+
+select,
+input,
+button {
+  font: inherit;
+}
